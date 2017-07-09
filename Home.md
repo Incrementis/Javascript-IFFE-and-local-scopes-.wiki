@@ -17,7 +17,7 @@ To understand what it means on javascript code level, here is an example:
 
 ```
 The ananymous function will be called immediately by the last two curved brackets. 
-In the listing above the value **42** is given to the argument _**anyVariable**_.
+In the listing above, the value **42** is given to the argument _**anyVariable**_.
 The curved brackets which encase the function, it seems, are needed to prevent any possible parse error and
  to improve readability. 
 
