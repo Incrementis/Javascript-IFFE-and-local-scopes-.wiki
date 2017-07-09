@@ -57,7 +57,7 @@ The Coder could think that _**anyFunction**_ reorganizes any List and
 gives an access with _**myList[0]**_. This is not the case! The value is **undefined** because variable _**i**_ 
 has at that time the value **-1**.
 
-Such situation should be solvable with IFFE and in the file "**iffe.js**" a solution is presented.   
+Such situation should be solvable with **IFFE** and in the file "**iffe.js**" a solution is presented.   
 
 ## Content
 The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
