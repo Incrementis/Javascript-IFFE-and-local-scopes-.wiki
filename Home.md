@@ -2,7 +2,7 @@
 
 [**IIFE**](https://developer.mozilla.org/en/docs/Glossary/IIFE) stands for **Immediately-invoked Function Expression**.
 
-To understand what it means on javascript code level, here is an example:
+To understand what it means in javascript code level, here follows an example:
 
 ```javascript
 //Anonymous function
