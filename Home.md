@@ -52,7 +52,7 @@ var aNumber = myList[0];
 
 console.log(aNumber());//Outputs "undefined"
 ```
-For understanding the second listing, it is important to understand [variable hoisting](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki).
+To understand the second listing, it is important to understand [variable hoisting](https://github.com/Incrementis/Javascript-variable-hoisting-/wiki).
 The Coder could think that _**anyFunction**_ reorganizes any List and
 gives an access with _**myList[0]**_. This is not the case! The value is **undefined** because variable _**i**_ 
 has at that time the value **-1**.
