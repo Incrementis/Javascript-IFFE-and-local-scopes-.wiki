@@ -2,6 +2,9 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-hoisting-and-try-catch-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-recursive-function-/wiki)
 ***
 
 [**IIFE**](https://developer.mozilla.org/en/docs/Glossary/IIFE) stands for **Immediately-invoked Function Expression**.
